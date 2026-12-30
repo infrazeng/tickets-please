@@ -1,0 +1,36 @@
+code,name,category
+GL,Greenland,visa-free
+FO,Faroe Islands,visa-free
+AX,Åland Islands,visa-free
+FK,Falkland Islands,visa-free
+NC,New Caledonia,visa-free
+PF,French Polynesia,visa-free
+WF,Wallis and Futuna,visa-free
+PM,Saint Pierre and Miquelon,visa-free
+BL,Saint Barthélemy,visa-free
+MF,Saint Martin,visa-free
+SX,Sint Maarten,visa-free
+AW,Aruba,visa-free
+CW,Curaçao,visa-free
+BM,Bermuda,visa-free
+KY,Cayman Islands,visa-free
+VG,British Virgin Islands,visa-free
+TC,Turks and Caicos,visa-free
+AI,Anguilla,visa-free
+MS,Montserrat,visa-free
+JE,Jersey,visa-free
+GG,Guernsey,visa-free
+IM,Isle of Man,visa-free
+CK,Cook Islands,visa-free
+NU,Niue,visa-free
+SH,Saint Helena,visa-free
+NF,Norfolk Island,exceptions
+PN,Pitcairn Islands,visa-free
+AS,American Samoa,visa-free
+PR,Puerto Rico,
+GU,Guam,
+VI,US Virgin Islands,
+MP,Northern Mariana Islands,
+EH,Western Sahara,unclear
+nc,Northern Cyprus,visa-free
+sl,Somaliland,e-visa

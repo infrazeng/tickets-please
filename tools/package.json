@@ -1,0 +1,13 @@
+{
+  "name": "tickets-please-tools",
+  "private": true,
+  "scripts": { "build": "node build-map.js" },
+  "dependencies": {
+    "country-flag-icons": "^1.6.22",
+    "d3-geo": "^3.1.2",
+    "i18n-iso-countries": "^7.14.0",
+    "topojson-client": "^3.1.0",
+    "topojson-simplify": "^3.0.3",
+    "world-atlas": "^2.0.2"
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tickets Please</title>
+<meta name="description" content="A colorful visa map for US passport holders. Hover over a country to see its rule, or open its flag ticket for a brief note.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <!-- Passport cover. For another passport, change the label, colors, name and emblem. -->
+  <svg class="passport" viewBox="0 0 220 310" role="img" aria-label="Illustrated US passport cover">
+    <rect x="8" y="10" width="208" height="296" rx="16" fill="#071722"/>
+    <rect width="208" height="296" rx="16" fill="#2c4a9a"/>
+    <path d="M0 16A16 16 0 0 1 16 0h8v296h-8a16 16 0 0 1-16-16z" fill="#223b80"/>
+    <g fill="#ffd873" text-anchor="middle" font-family="'Bebas Neue',Impact,sans-serif">
+      <text x="114" y="52" font-size="38" letter-spacing="3">Passport</text>
+      <text x="114" y="236" font-size="19" letter-spacing="1">United States</text>
+      <text x="114" y="256" font-size="19" letter-spacing="1">of America</text>
+    </g>
+    <g fill="#ffd873">
+      <path d="M92 118C70 92 46 90 34 96c4 6 9 8 14 9-5 2-8 2-11 1 4 9 11 12 18 12-4 3-8 3-11 3 6 8 14 10 21 8-3 4-6 5-9 6 9 5 20 3 28-3z"/>
+      <path d="M136 118c22-26 46-28 58-22-4 6-9 8-14 9 5 2 8 2 11 1-4 9-11 12-18 12 4 3 8 3 11 3-6 8-14 10-21 8 3 4 6 5 9 6-9 5-20 3-28-3z"/>
+      <path d="M114 78c-9 0-15 6-15 14 0 5 2 8 4 11h22c2-3 4-6 4-11l9-2c-3-8-13-12-24-12z"/>
+      <path d="M94 104h40v30c0 16-9 25-20 31-11-6-20-15-20-31z"/>
+      <path d="M100 172l14-6 14 6-5 18-9-6-9 6z"/>
+      <rect x="98" y="272" width="32" height="14" rx="4" fill="none" stroke="#ffd873" stroke-width="2.5"/><circle cx="114" cy="279" r="4"/>
+    </g>
+    <circle cx="117" cy="89" r="2.4" fill="#2c4a9a"/>
+    <path d="M94 114h40M102 118v37M110 118v44M118 118v44M126 118v37" stroke="#2c4a9a" stroke-width="3.4"/>
+  </svg>
+  <div>
+    <h1>Tickets Please</h1>
+    <p id="intro">Where can you go with a US passport? Pick a country on the map, or find its flag below.</p>
+  </div>
+</header>
+<main>
+  <div class="mapwrap" id="mapwrap"><svg id="map" aria-hidden="true"></svg></div>
+  <nav id="key" aria-label="Jump to a section"></nav>
+  <div class="find"><label for="q">Find a country</label><input id="q" type="search" autocomplete="off" placeholder="Try Vietnam"><p id="none" role="status"></p></div>
+  <div id="bands"><p class="wait">Loading countries…</p></div>
+</main>
+<!-- Sources and dates. Update these whenever you change data/rules.csv. -->
+<footer>
+  <h2>Before you book</h2>
+  <p>Tickets Please isn't an official site. Rules change quickly, so confirm with the embassy or the <a href="https://travel.state.gov/">State Department</a> before you buy a ticket. These notes cover short tourist trips on a regular US passport.</p>
+  <p>Rules last collected December 30, 2026 from <a href="https://en.wikipedia.org/wiki/Visa_requirements_for_United_States_citizens">Wikipedia's page for US citizens</a>, shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. This summary is shared on the same terms. 80 countries, including nearly all that need an e-visa or visa on arrival, were also compared with State Department pages. Level 4 warnings match the State Department’s list on the same date.</p>
+  <p>Flags adapted from <a href="https://www.npmjs.com/package/country-flag-icons">country-flag-icons</a> (MIT). Map from <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Borders are simplified and aren't a position on any dispute.</p>
+</footer>
+<div id="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
